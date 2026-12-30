@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书待办与周报"
+  short_description: "在个人云端把飞书工作分成我来完成和我来跟进，并生成每周 HTML 周报"
+  default_prompt: "使用 $feishu-dida-weekly 为我的账号配置飞书与滴答清单，先核查授权和重复任务，并介绍可选的日历、会议详情与文档搜索只读权限。"

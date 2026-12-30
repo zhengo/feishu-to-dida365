@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>飞书待办与周报 · 安装向导</title>
+<style>
+:root{--ink:#162f30;--teal:#006855;--line:#ccdad4;--soft:#526966;--page:#f6f8f3}*{box-sizing:border-box}body{font:16px/1.72 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);margin:0;background:var(--page);overflow-wrap:anywhere}
+main{max-width:1040px;margin:0 auto;padding:0 clamp(18px,5vw,50px)}header,footer,.buttons,.brand,.split{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{padding:26px 0 22px;border-bottom:1px solid var(--line)}.brand{font-size:18px;font-weight:700;gap:10px}.brand svg{width:33px;height:33px}small,.muted,footer{color:var(--soft);font-size:14px}h1,h2,h3,p{margin:0}h1{font:700 clamp(32px,4.5vw,50px)/1.25 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:-.02em;margin-bottom:12px}h2{font-size:24px;line-height:1.4;margin-bottom:12px}h3{font-size:17px;margin-bottom:5px}.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center;padding:40px 0 32px}.hero p{max-width:27em;color:var(--soft)}
+.paper{background:#fff;border:1px solid var(--line);padding:16px 20px;border-radius:12px;box-shadow:0 5px 18px #24453208}.line{display:flex;gap:12px;align-items:flex-start;padding:11px 0;font-size:14px}.line+.line{border-top:1px solid #e1e9e5}.line strong{display:block;font-size:16px}.line i{width:11px;height:11px;border-radius:50%;background:#0a846b;margin-top:8px;flex-shrink:0}.line:nth-child(2) i{background:#c58d2c}.line:nth-child(3) i{background:#557cba}
+.launch{background:#103f39;color:#f8fffd;padding:clamp(20px,4vw,32px);border-radius:14px}.launch p{color:#d2e7e2}.launch strong{color:#fff}button{cursor:pointer;border:1px solid transparent;padding:12px 18px;border-radius:8px;line-height:1.4;font-family:inherit;font-weight:600;font-size:16px}button:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #d19428;outline-offset:4px}button:hover{filter:brightness(.95)}button:first-child{background:#baf5cd;color:#124833}.second{background:transparent;border-color:#8cb3a8;color:#fff}.second:hover{background:#18524b}.buttons{margin-top:20px;justify-content:flex-start}.launch #notice{font-size:14px;margin-top:12px;color:#bfeadb}
+section{margin:30px 0}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.steps article{border-top:2px solid var(--line);padding-top:12px}.steps strong{font-size:14px;letter-spacing:.06em;color:var(--teal)}.steps p{font-size:15px;color:var(--soft)}
+details{padding:14px 0;border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:600;font-size:17px}details p{margin:10px 0 0;max-width:55em}textarea,pre{font-family:inherit;line-height:1.75;font-size:15px;background:white;width:100%;color:var(--ink);white-space:pre-wrap;word-break:break-word;padding:18px;border:1px solid var(--line);border-radius:8px}textarea{min-height:240px;resize:vertical;margin-top:10px}a{color:var(--teal)}footer{margin-top:18px;padding:20px 0 36px;border-top:1px solid var(--line)}
+@media(max-width:720px){.hero,.steps{grid-template-columns:1fr;gap:18px}.hero{padding:26px 0}.line{padding:7px 0}.buttons button{width:100%}.launch h2,h2{font-size:21px}pre{padding:12px}header{padding:18px 0}}
+@media print{body{background:white}main{padding:0}.launch,.launch p,.launch strong,.launch #notice{background:white;color:var(--ink);padding:0}.buttons,.advanced,footer{display:none}article,details{break-inside:avoid}pre{border:0;padding:0;font-size:11pt}}
+</style>
+</head><body><main>
+<header><div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#086856"/><path d="M8 18l6 6 14-14" fill="none" stroke="#c7fadf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>飞书待办与周报</div><small>个人安装指南　@@VERSION@@</small></header>
+<div class="hero"><div><h1>把工作约定<br>放进滴答清单</h1><p>你要做的、你要跟进的，分开记录。每周一回顾上周进展，看看这周该先做什么。</p></div>
+<div class="paper" aria-label="使用效果示例"><div class="line"><i></i><div><strong>我来完成</strong>别人请我核对材料，我负责回复。</div></div><div class="line"><i></i><div><strong>我来跟进</strong>我请同事确认时间，等他反馈。</div></div><div class="line"><i></i><div><strong>每周一 09:00</strong>在自己的云端对话里打开周报。</div></div></div></div>
+<div class="launch"><h2>先选一种方式开始</h2>
+<p style="margin-bottom:12px"><strong>已经装过旧版</strong>　点「升级云端规则」，粘贴到原来的 Codex 云端对话。保留原清单和排程，从下一轮起查完已选范围内的新增消息。只想补授权可点「只补读取权限」。</p>
+<p><strong>首次安装，收到 ZIP 压缩包</strong>　先解压。Windows 双击 <strong>Install-Windows.cmd</strong>，Mac 双击 <strong>Install-macOS.command</strong>。看到云端向导后，直接按下面三步做。</p>
+<p style="margin-top:10px"><strong>只收到这个网页，或双击没有启动</strong>　点击下方按钮，把复制的说明粘贴到自己的 Codex 云端新对话中，按发送。也可以下载配置文件，作为附件发送并写上“请按附件启动安装向导”。</p>
+<div class="buttons"><button id="copy" type="button">复制安装说明</button><button class="second" type="button" id="upgrade">升级云端规则</button><button id="extend" class="second" type="button">只补读取权限</button><button id="download" class="second" type="button">下载配置文件</button></div>
+<p role="status" id="notice">在飞书里预览时按钮可能不可用。请先下载，再用电脑浏览器打开。也可以直接展开页面最下方的完整说明。</p></div>
+<section><h2>打开向导后，跟着做三步</h2><div class="steps">
+<article><strong>01　准备账号</strong><h3>登录自己的账号</h3><p>准备好飞书、国内版滴答清单和支持云端任务的 Codex。先确认公司允许云端处理选中的工作消息。</p></article>
+<article><strong>02　确认授权</strong><h3>用手机飞书扫码</h3><p>跟着向导连接滴答、核对飞书权限。成功后回到同一对话说“已授权完成”。还在审批就先告诉向导。</p></article>
+<article><strong>03　检查效果</strong><h3>打开两张清单</h3><p>确认分类后再允许写入。到「我来完成」「我来跟进」检查结果。只看收集箱会错过分类任务。</p></article>
+</div></section>
+<details><summary>什么时候能看到新任务？为什么手机没有提醒？</summary><p>默认在工作日 09:00 至 18:00 每半小时检查一次。消息按页读完，遇到未能读完的区间会报告并继续补查。任务可以只有日期，没有闹钟。可在云端对话中明确约定提醒时间。</p></details>
+<details><summary>怎样申请日历、会议和文档搜索权限？</summary>
+<p>先点「只补读取权限」，到原来的云端对话粘贴并发送。告诉向导你要哪几项，例如“只要日历”或“三项都申请”。仅补权限不会增加定时任务。</p>
+<p>本人用飞书扫码。若显示等待审批，先等组织批准。通过后回原对话说“审批已通过，请只补还缺的权限”。看到授权成功再说“已授权完成”，让向导逐项验证。二维码过期请让它重新生成。</p>
+<p>会议只查基本信息，不查录音。能搜索到文档，也可能无法打开正文。此流程不申请发消息或修改文件的权限。</p></details>
+<details><summary>我想把周报发到飞书的“自己”，怎么做？</summary><p>告诉向导“先发一份没有工作内容的 HTML 测试文件到飞书的自己”。发送权限比只发给自己更广，按公司要求审批。等待时可以让向导把这件事记进「我来跟进」。通过后回原对话继续验证。确认能看到中文和双色横条后，可另行选择是否每周都投递。默认不开通，不发邮件。</p></details>
+<details><summary>怎样确认关机后还在运行？怎样暂停？</summary><p>打开<a href="https://chatgpt.com/schedules" rel="noreferrer">任务管理</a>查看下次运行时间。过了第一个检查点，再向原对话询问实际执行结果。若要停用，先暂停对应的待办检查和周报，再确认已暂停。删掉安装包不会关掉云端任务。</p></details>
+<details><summary>从解压到停用，一步一步看详细说明</summary><pre id="guide">@@GUIDE@@</pre></details>
+<details class="advanced" id="manual"><summary>备用入口 · 展开并复制完整配置给 Codex</summary><p class="muted">这段内容是给助手看的。你只要全部复制，不需要理解或修改。此页面未填写任何账号信息。</p>
+<textarea readonly aria-label="完整配置" id="recipe" spellcheck="false">@@RECIPE@@</textarea></details>
+<details class="advanced" id="extendManual"><summary>已安装用户备用入口 · 手动复制补权限说明</summary><p>全部复制给原云端对话，不需要改文字。也可以直接附上安装包中的「补充读取权限.txt」。</p>
+<textarea readonly aria-label="补充读取权限" id="extendText" spellcheck="false">@@EXTEND@@</textarea></details>
+<details class="advanced" id="upgradeManual"><summary>已安装用户备用入口 · 升级原云端规则</summary><p>只发给原来的云端对话。若已有多个同名任务，先让助手列出你要更新的那一条。</p><textarea readonly aria-label="升级云端规则" id="upgradeText" spellcheck="false">@@UPGRADE@@</textarea></details>
+<footer><span>页面可离线查看，打开页面不会读取飞书或滴答清单。</span><span>请勿转发自己的授权二维码</span></footer></main>
+<script>
+(function(){
+const get=id=>document.getElementById(id), recipe=get("recipe");
+const note=t=>{get("notice").textContent=t};
+get("copy").onclick=async function(){
+  try{
+    await navigator.clipboard.writeText(recipe.value);
+    note("已复制。请粘贴到你自己的 Codex 云端对话并按发送。当前还没有连接任何账号。");
+  }catch(e){
+    get("manual").open=true;recipe.focus();recipe.select();
+    note("已选中下方说明，请按 Ctrl+C 或 Mac 的 Command+C，然后粘贴到云端对话中。");
+  }
+};
+get("extend").onclick=async function(){
+  const content=get("extendText");
+  try{
+    await navigator.clipboard.writeText(content.value);
+    note("已复制补权限说明。请粘贴给原来的 Codex 云端对话，选择要申请的项目。还没有发起授权。");
+  }catch(e){
+    get("extendManual").open=true;content.focus();content.select();
+    note("已选中补权限说明。按 Ctrl+C 或在 Mac 上按 Command+C，再粘贴到原云端对话。");
+  }
+};
+get("upgrade").onclick=async function(){
+  const content=get("upgradeText");
+  try{
+    await navigator.clipboard.writeText(content.value);
+    note("已复制升级说明。请粘贴到原云端对话并发送，保留原来的清单和时间。");
+  }catch(e){
+    get("upgradeManual").open=true;content.focus();content.select();
+    note("已选中升级说明。请手动复制并发送给原云端对话。");
+  }
+};
+get("download").onclick=function(){
+  try{
+    const url=URL.createObjectURL(new Blob([recipe.value],{type:"text/markdown;charset=utf-8"}));
+    const link=document.createElement("a");link.href=url;link.download="cloud-setup.md";
+    document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+    note("请在下载目录找 cloud-setup.md，附到 Codex 云端对话并告诉它“请按附件启动安装向导”。");
+  }catch(e){get("manual").open=true;note("浏览器限制下载，请展开下面的说明手动复制。")}
+};
+})();
+</script></body></html>
